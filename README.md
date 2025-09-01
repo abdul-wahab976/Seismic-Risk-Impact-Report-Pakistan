@@ -1,0 +1,1 @@
+# Seismic-Risk-Impact-Report-Pakistan
